@@ -143,7 +143,7 @@ export function AuthScreen({ onAuthenticated }: AuthScreenProps) {
         </div>
 
         <p className="relative z-10 mt-10 text-xs text-slate-400">
-          CodeAlpha Full-Stack Development Internship · Task 3 — Karta (ካርታ)
+          Karta (ካርታ) — Collaborative Project Management Platform
         </p>
       </div>
 

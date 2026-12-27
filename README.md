@@ -1,6 +1,6 @@
-# Karta (ካርታ) — Collaborative Project Management Tool
+# Karta (ካርታ) — Collaborative Project Management Platform
 
-CodeAlpha Full-Stack Development Internship (**Task 3**): A full-stack Kanban & team collaboration application inspired by Trello and Asana, featuring real-time WebSocket synchronization.
+A full-stack Kanban & team collaboration platform inspired by Trello and Asana, featuring real-time WebSocket synchronization.
 
 ## Tech Stack
 
